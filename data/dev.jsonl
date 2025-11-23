@@ -1,0 +1,150 @@
+{"id": "utt_10049", "text": "send invoice to david dash lee at rediffmail dot com attention mary b singh okay", "entities": [{"start": 16, "end": 52, "label": "EMAIL"}, {"start": 63, "end": 75, "label": "PERSON_NAME"}]}
+{"id": "utt_10115", "text": "verification code sent to 3471500795 and alex point martin at outlook dot com", "entities": [{"start": 26, "end": 36, "label": "PHONE"}, {"start": 41, "end": 77, "label": "EMAIL"}]}
+{"id": "utt_10078", "text": "san jose nine eight zero eight one seven two to seven six", "entities": [{"start": 0, "end": 8, "label": "CITY"}, {"start": 9, "end": 57, "label": "PHONE"}]}
+{"id": "utt_10139", "text": "uhh send to", "entities": []}
+{"id": "utt_10080", "text": "flying to hyderabad tomorrow", "entities": [{"start": 10, "end": 19, "label": "CITY"}]}
+{"id": "utt_10099", "text": "er i am sachin anderson my phone is won four nine o six seven eight seven seven four", "entities": [{"start": 8, "end": 23, "label": "PERSON_NAME"}, {"start": 36, "end": 84, "label": "PHONE"}]}
+{"id": "utt_10023", "text": "uh forward from r i l e at outlook dot com to v dot singh at outlook dot com you see", "entities": [{"start": 16, "end": 42, "label": "EMAIL"}, {"start": 46, "end": 76, "label": "EMAIL"}]}
+{"id": "utt_10077", "text": "contact details jordan o kulkarni 942 no sorry two nine eight nine nine four ate eight five seven alex dot johnson at company let me correct that outlook dot com surat", "entities": [{"start": 16, "end": 33, "label": "PERSON_NAME"}, {"start": 34, "end": 97, "label": "PHONE"}, {"start": 98, "end": 161, "label": "EMAIL"}, {"start": 162, "end": 167, "label": "CITY"}]}
+{"id": "utt_10043", "text": "basically appointment scheduled 11 slash 12 slash 2017 at the airport for emily taylor", "entities": [{"start": 32, "end": 54, "label": "DATE"}, {"start": 58, "end": 69, "label": "LOCATION"}, {"start": 74, "end": 86, "label": "PERSON_NAME"}]}
+{"id": "utt_10067", "text": "i moved to austin last thursday nov 23", "entities": [{"start": 11, "end": 17, "label": "CITY"}, {"start": 23, "end": 38, "label": "DATE"}]}
+{"id": "utt_10039", "text": "in sydney downtown area", "entities": [{"start": 3, "end": 9, "label": "CITY"}]}
+{"id": "utt_10087", "text": "charge it to card seven six nine four won five eight two eight eight two nine eight four three nine", "entities": [{"start": 18, "end": 99, "label": "CREDIT_CARD"}]}
+{"id": "utt_10021", "text": "send invoice to aditya dot sinha at icloud dot com attention chris lee like", "entities": [{"start": 16, "end": 50, "label": "EMAIL"}, {"start": 61, "end": 70, "label": "PERSON_NAME"}]}
+{"id": "utt_10093", "text": "can you send that to r dot davis at hotmail dot com please", "entities": [{"start": 21, "end": 51, "label": "EMAIL"}]}
+{"id": "utt_10119", "text": "ahhh ravi rodriguez lives in london email kumar 914 at icloud dot com", "entities": [{"start": 5, "end": 19, "label": "PERSON_NAME"}, {"start": 29, "end": 35, "label": "CITY"}, {"start": 42, "end": 69, "label": "EMAIL"}]}
+{"id": "utt_10055", "text": "call me on seven one too seven five eight errr one six eight four i live in kanpur", "entities": [{"start": 11, "end": 65, "label": "PHONE"}, {"start": 76, "end": 82, "label": "CITY"}]}
+{"id": "utt_10018", "text": "contact details vikram jackson 1 seven nine 5 three seven four seven nine nine taylor underscore taylor at hotmail dot com atlanta", "entities": [{"start": 16, "end": 30, "label": "PERSON_NAME"}, {"start": 31, "end": 78, "label": "PHONE"}, {"start": 79, "end": 122, "label": "EMAIL"}, {"start": 123, "end": 130, "label": "CITY"}]}
+{"id": "utt_10007", "text": "billing address is downtown houston", "entities": [{"start": 19, "end": 27, "label": "LOCATION"}, {"start": 28, "end": 35, "label": "CITY"}]}
+{"id": "utt_10110", "text": "charge it to card seven to four nine 7824 seven oh zero six 6505", "entities": [{"start": 18, "end": 64, "label": "CREDIT_CARD"}]}
+{"id": "utt_10104", "text": "hmm the number is 7438144264 and", "entities": [{"start": 18, "end": 28, "label": "PHONE"}]}
+{"id": "utt_10127", "text": "uh this is a follow up call", "entities": []}
+{"id": "utt_10084", "text": "my phone number is 888 001 3778 i stay in kochi", "entities": [{"start": 19, "end": 31, "label": "PHONE"}, {"start": 42, "end": 47, "label": "CITY"}]}
+{"id": "utt_10095", "text": "payment card six six nine eight valid until friday aug 12 sort of", "entities": [{"start": 13, "end": 31, "label": "CREDIT_CARD"}, {"start": 44, "end": 57, "label": "DATE"}]}
+{"id": "utt_10019", "text": "alright send it to g dot rodriguez at live dot com on 1 jun 2021", "entities": [{"start": 19, "end": 50, "label": "EMAIL"}, {"start": 54, "end": 64, "label": "DATE"}]}
+{"id": "utt_10098", "text": "like by 9/27/21 or sooner", "entities": [{"start": 8, "end": 15, "label": "DATE"}]}
+{"id": "utt_10025", "text": "reservation 15 apr 2021 for susan johnson at the park", "entities": [{"start": 12, "end": 23, "label": "DATE"}, {"start": 28, "end": 41, "label": "PERSON_NAME"}, {"start": 45, "end": 53, "label": "LOCATION"}]}
+{"id": "utt_10046", "text": "payment method four three five two five seven zero two six one seven eight five seven zero three expiration 23 aug 2023", "entities": [{"start": 15, "end": 96, "label": "CREDIT_CARD"}, {"start": 108, "end": 119, "label": "DATE"}]}
+{"id": "utt_10063", "text": "flying to guwahati tomorrow see", "entities": [{"start": 10, "end": 18, "label": "CITY"}]}
+{"id": "utt_10107", "text": "you see appointment scheduled july 2017 at the library for anita lee", "entities": [{"start": 30, "end": 39, "label": "DATE"}, {"start": 43, "end": 54, "label": "LOCATION"}, {"start": 59, "end": 68, "label": "PERSON_NAME"}]}
+{"id": "utt_10081", "text": "traveling from amsterdam to amsterdam on 11/28/17 actually", "entities": [{"start": 15, "end": 24, "label": "CITY"}, {"start": 28, "end": 37, "label": "CITY"}, {"start": 41, "end": 49, "label": "DATE"}]}
+{"id": "utt_10042", "text": "so payment method four nine zero four expiration 24th of october 2020", "entities": [{"start": 18, "end": 37, "label": "CREDIT_CARD"}, {"start": 49, "end": 69, "label": "DATE"}]}
+{"id": "utt_10051", "text": "email me at alex underscore joshi at live dot com my name is patricia kumar", "entities": [{"start": 12, "end": 49, "label": "EMAIL"}, {"start": 61, "end": 75, "label": "PERSON_NAME"}]}
+{"id": "utt_10040", "text": "call back number area code 825 then zero two two two six two eight name ritu chopra", "entities": [{"start": 17, "end": 66, "label": "PHONE"}, {"start": 72, "end": 83, "label": "PERSON_NAME"}]}
+{"id": "utt_10136", "text": "kind of order number 4371", "entities": []}
+{"id": "utt_10069", "text": "houston 30755 36681", "entities": [{"start": 0, "end": 7, "label": "CITY"}, {"start": 8, "end": 19, "label": "PHONE"}]}
+{"id": "utt_10125", "text": "how do i reset my password see", "entities": []}
+{"id": "utt_10071", "text": "you can reach me at sarah dot miller at gmail my bad mail dot com or call area code 090 then six one two one two five three", "entities": [{"start": 20, "end": 65, "label": "EMAIL"}, {"start": 74, "end": 123, "label": "PHONE"}]}
+{"id": "utt_10133", "text": "um i want to cancel my subscription yeah", "entities": []}
+{"id": "utt_10079", "text": "verma sangeeta will visit the gym on thursday oct 28", "entities": [{"start": 0, "end": 14, "label": "PERSON_NAME"}, {"start": 26, "end": 33, "label": "LOCATION"}, {"start": 37, "end": 52, "label": "DATE"}]}
+{"id": "utt_10140", "text": "downtown traffic", "entities": []}
+{"id": "utt_10112", "text": "reservation for sangeeta anderson on 6 slash 18 slash 2023", "entities": [{"start": 16, "end": 33, "label": "PERSON_NAME"}, {"start": 37, "end": 58, "label": "DATE"}]}
+{"id": "utt_10011", "text": "deliver to the building in rome contact david williams", "entities": [{"start": 11, "end": 23, "label": "LOCATION"}, {"start": 27, "end": 31, "label": "CITY"}, {"start": 40, "end": 54, "label": "PERSON_NAME"}]}
+{"id": "utt_10102", "text": "like i am located in lucknow at the center", "entities": [{"start": 21, "end": 28, "label": "CITY"}, {"start": 32, "end": 42, "label": "LOCATION"}]}
+{"id": "utt_10072", "text": "payment from vishal mehta card eight five five nine two zero four one six seven five one to one eight four date 12 jun 2016 like", "entities": [{"start": 13, "end": 25, "label": "PERSON_NAME"}, {"start": 31, "end": 106, "label": "CREDIT_CARD"}, {"start": 112, "end": 123, "label": "DATE"}]}
+{"id": "utt_10089", "text": "basically my card is eight six six zero expires saturday mar 24", "entities": [{"start": 21, "end": 39, "label": "CREDIT_CARD"}, {"start": 48, "end": 63, "label": "DATE"}]}
+{"id": "utt_10138", "text": "floor 19", "entities": []}
+{"id": "utt_10036", "text": "call nisha on 661 hold on zero to ate one zero six seven nine six five regarding 7/10/17 appointment", "entities": [{"start": 5, "end": 10, "label": "PERSON_NAME"}, {"start": 14, "end": 70, "label": "PHONE"}, {"start": 81, "end": 88, "label": "DATE"}]}
+{"id": "utt_10116", "text": "address in seattle is", "entities": [{"start": 11, "end": 18, "label": "CITY"}]}
+{"id": "utt_10060", "text": "forward from nikhil dash kim at company dot com to taylor point patel at email dot com", "entities": [{"start": 13, "end": 47, "label": "EMAIL"}, {"start": 51, "end": 86, "label": "EMAIL"}]}
+{"id": "utt_10128", "text": "actually the website is not working you see", "entities": []}
+{"id": "utt_10015", "text": "near mumbai city limits", "entities": [{"start": 5, "end": 11, "label": "CITY"}]}
+{"id": "utt_10113", "text": "appointment scheduled the 1 of december at the area for john reddy", "entities": [{"start": 22, "end": 39, "label": "DATE"}, {"start": 43, "end": 51, "label": "LOCATION"}, {"start": 56, "end": 66, "label": "PERSON_NAME"}]}
+{"id": "utt_10122", "text": "i need clarification on something", "entities": []}
+{"id": "utt_10002", "text": "my appointment is on 11 dec 2018 at the building", "entities": [{"start": 21, "end": 32, "label": "DATE"}, {"start": 36, "end": 48, "label": "LOCATION"}]}
+{"id": "utt_10094", "text": "the email on file should be sneha dot mehta at live i mean rediffmail dot com for ms mary malhotra", "entities": [{"start": 28, "end": 77, "label": "EMAIL"}, {"start": 82, "end": 98, "label": "PERSON_NAME"}]}
+{"id": "utt_10005", "text": "moving from lima to lima soon", "entities": [{"start": 12, "end": 16, "label": "CITY"}, {"start": 20, "end": 24, "label": "CITY"}]}
+{"id": "utt_10068", "text": "okay transfer to account three one seven seven three three six three eight won to five 1810 for mr robert gonzalez", "entities": [{"start": 25, "end": 91, "label": "CREDIT_CARD"}, {"start": 96, "end": 114, "label": "PERSON_NAME"}]}
+{"id": "utt_10052", "text": "actually alright send it to arjun dot chandra at mail my bad company dot com on mar 26 no sorry 17", "entities": [{"start": 28, "end": 76, "label": "EMAIL"}, {"start": 80, "end": 98, "label": "DATE"}]}
+{"id": "utt_10031", "text": "update contact to eight two six zero four zero two three five two and patel dot thomas at yahoo let me correct that yahoo dot com", "entities": [{"start": 18, "end": 65, "label": "PHONE"}, {"start": 70, "end": 129, "label": "EMAIL"}]}
+{"id": "utt_10026", "text": "umm payment from neha l joshi card one two eight five eight two nine one 9533 six seven eight three date february 6 2020", "entities": [{"start": 17, "end": 29, "label": "PERSON_NAME"}, {"start": 35, "end": 99, "label": "CREDIT_CARD"}, {"start": 105, "end": 120, "label": "DATE"}]}
+{"id": "utt_10150", "text": "um located in", "entities": []}
+{"id": "utt_10083", "text": "name on card is nisha pillai number won nine one five for eight six seven eight two four three for six nine six look", "entities": [{"start": 16, "end": 28, "label": "PERSON_NAME"}, {"start": 36, "end": 111, "label": "CREDIT_CARD"}]}
+{"id": "utt_10047", "text": "appointment scheduled 11/16/22 at the library for naveen brown", "entities": [{"start": 22, "end": 30, "label": "DATE"}, {"start": 34, "end": 45, "label": "LOCATION"}, {"start": 50, "end": 62, "label": "PERSON_NAME"}]}
+{"id": "utt_10073", "text": "patel kim thursday apr 13", "entities": [{"start": 0, "end": 9, "label": "PERSON_NAME"}, {"start": 10, "end": 25, "label": "DATE"}]}
+{"id": "utt_10149", "text": "well at work dot", "entities": []}
+{"id": "utt_10012", "text": "my card on file ending in 7344 oops seven zero nine six four eight for nine two two eight four one nine three six so", "entities": [{"start": 26, "end": 113, "label": "CREDIT_CARD"}]}
+{"id": "utt_10003", "text": "alright send it to alex dot reddy at gmail dot com on 3 slash 5 slash 2015", "entities": [{"start": 19, "end": 50, "label": "EMAIL"}, {"start": 54, "end": 74, "label": "DATE"}]}
+{"id": "utt_10145", "text": "sort of the center of attention", "entities": []}
+{"id": "utt_10027", "text": "appointment scheduled august 4 2016 at downtown for sneha chopra", "entities": [{"start": 22, "end": 35, "label": "DATE"}, {"start": 39, "end": 47, "label": "LOCATION"}, {"start": 52, "end": 64, "label": "PERSON_NAME"}]}
+{"id": "utt_10120", "text": "booking for kiran kulkarni party of two on may 19 2015 hmm", "entities": [{"start": 12, "end": 26, "label": "PERSON_NAME"}, {"start": 43, "end": 54, "label": "DATE"}]}
+{"id": "utt_10086", "text": "okay the card is four two seven seven five seven eight eight three nine one six nine one eight four expiring 4/25/24 basically", "entities": [{"start": 17, "end": 99, "label": "CREDIT_CARD"}, {"start": 109, "end": 116, "label": "DATE"}]}
+{"id": "utt_10082", "text": "booking for linda hernandez party of two on 3 slash 25 slash 2015", "entities": [{"start": 12, "end": 27, "label": "PERSON_NAME"}, {"start": 44, "end": 65, "label": "DATE"}]}
+{"id": "utt_10017", "text": "ah send invoice to linda dot smith at icloud dot com attention nikhil thomas well", "entities": [{"start": 19, "end": 52, "label": "EMAIL"}, {"start": 63, "end": 76, "label": "PERSON_NAME"}]}
+{"id": "utt_10124", "text": "um the website is not working", "entities": []}
+{"id": "utt_10147", "text": "so reference 983 948", "entities": []}
+{"id": "utt_10037", "text": "call deepak anderson on 9 1 7 3 8 7 zero five four seven regarding feb 8 actually no 6 appointment", "entities": [{"start": 5, "end": 20, "label": "PERSON_NAME"}, {"start": 24, "end": 56, "label": "PHONE"}, {"start": 67, "end": 86, "label": "DATE"}]}
+{"id": "utt_10117", "text": "deliver to the building in chandigarh contact naveen kapoor", "entities": [{"start": 11, "end": 23, "label": "LOCATION"}, {"start": 27, "end": 37, "label": "CITY"}, {"start": 46, "end": 59, "label": "PERSON_NAME"}]}
+{"id": "utt_10121", "text": "could you please help me yeah", "entities": []}
+{"id": "utt_10059", "text": "actually the email on file should be sam dot nguyen at gmail dot com for asha joshi", "entities": [{"start": 37, "end": 68, "label": "EMAIL"}, {"start": 73, "end": 83, "label": "PERSON_NAME"}]}
+{"id": "utt_10044", "text": "card ending one one six four eight nine six three nine four four for seven eight eight eight name alex hernandez um", "entities": [{"start": 12, "end": 92, "label": "CREDIT_CARD"}, {"start": 98, "end": 112, "label": "PERSON_NAME"}]}
+{"id": "utt_10074", "text": "shipping to neha reddy at uptown in reading", "entities": [{"start": 12, "end": 22, "label": "PERSON_NAME"}, {"start": 26, "end": 32, "label": "LOCATION"}, {"start": 36, "end": 43, "label": "CITY"}]}
+{"id": "utt_10111", "text": "i am asha thomas my phone is two zero six zero two seven zero seven seven eight", "entities": [{"start": 5, "end": 16, "label": "PERSON_NAME"}, {"start": 29, "end": 79, "label": "PHONE"}]}
+{"id": "utt_10010", "text": "i am located in surat at the region", "entities": [{"start": 16, "end": 21, "label": "CITY"}, {"start": 25, "end": 35, "label": "LOCATION"}]}
+{"id": "utt_10045", "text": "yeah meeting at the stadium in boston on dec 13 twenty twenty uh", "entities": [{"start": 16, "end": 27, "label": "LOCATION"}, {"start": 31, "end": 37, "label": "CITY"}, {"start": 41, "end": 61, "label": "DATE"}]}
+{"id": "utt_10038", "text": "appointment april 2025 room three", "entities": [{"start": 12, "end": 22, "label": "DATE"}]}
+{"id": "utt_10076", "text": "like mailing address san diego the corner", "entities": [{"start": 21, "end": 30, "label": "CITY"}, {"start": 31, "end": 41, "label": "LOCATION"}]}
+{"id": "utt_10096", "text": "okay riley gupta at won won two seven five two five one three five regarding", "entities": [{"start": 5, "end": 16, "label": "PERSON_NAME"}, {"start": 20, "end": 66, "label": "PHONE"}]}
+{"id": "utt_10101", "text": "verification code sent to 91850 26667 and l dot wilson at protonmail dot com", "entities": [{"start": 26, "end": 37, "label": "PHONE"}, {"start": 42, "end": 76, "label": "EMAIL"}]}
+{"id": "utt_10065", "text": "reservation for amit bansal on oct 13 let me correct that 28 basically", "entities": [{"start": 16, "end": 27, "label": "PERSON_NAME"}, {"start": 31, "end": 60, "label": "DATE"}]}
+{"id": "utt_10016", "text": "james miller jul 22 twenty twenty", "entities": [{"start": 0, "end": 12, "label": "PERSON_NAME"}, {"start": 13, "end": 33, "label": "DATE"}]}
+{"id": "utt_10148", "text": "sort of floor 16", "entities": []}
+{"id": "utt_10108", "text": "email address p dot chopra at company dot com or", "entities": [{"start": 14, "end": 45, "label": "EMAIL"}]}
+{"id": "utt_10032", "text": "card like two six five three you know", "entities": [{"start": 10, "end": 28, "label": "CREDIT_CARD"}]}
+{"id": "utt_10030", "text": "charge it to card 9296 wait five seven four o six seven three too six one three five one zero five three kind of", "entities": [{"start": 18, "end": 104, "label": "CREDIT_CARD"}]}
+{"id": "utt_10024", "text": "the email on file should be s u s a at company dot com for akash mehta", "entities": [{"start": 28, "end": 54, "label": "EMAIL"}, {"start": 59, "end": 70, "label": "PERSON_NAME"}]}
+{"id": "utt_10143", "text": "umm reference 692 761", "entities": []}
+{"id": "utt_10001", "text": "my appointment is on feb 9 2015 at the square", "entities": [{"start": 21, "end": 31, "label": "DATE"}, {"start": 35, "end": 45, "label": "LOCATION"}]}
+{"id": "utt_10092", "text": "traveling from lincoln to lincoln on the 8 of january", "entities": [{"start": 15, "end": 22, "label": "CITY"}, {"start": 26, "end": 33, "label": "CITY"}, {"start": 37, "end": 53, "label": "DATE"}]}
+{"id": "utt_10109", "text": "call back number 213 no sorry zero two seven o two zero one two three three name riley rao", "entities": [{"start": 17, "end": 75, "label": "PHONE"}, {"start": 81, "end": 90, "label": "PERSON_NAME"}]}
+{"id": "utt_10066", "text": "mailing address tokyo the area", "entities": [{"start": 16, "end": 21, "label": "CITY"}, {"start": 22, "end": 30, "label": "LOCATION"}]}
+{"id": "utt_10091", "text": "basically verification code sent to 805 hold on two eight seven eight zero fore four four six oh and david dot taylor at email dot com", "entities": [{"start": 36, "end": 96, "label": "PHONE"}, {"start": 101, "end": 134, "label": "EMAIL"}]}
+{"id": "utt_10033", "text": "billing address is the restaurant thiruvananthapuram", "entities": [{"start": 19, "end": 33, "label": "LOCATION"}, {"start": 34, "end": 52, "label": "CITY"}]}
+{"id": "utt_10146", "text": "using my credit card", "entities": []}
+{"id": "utt_10105", "text": "my appointment is on wednesday oct 21 at the region", "entities": [{"start": 21, "end": 37, "label": "DATE"}, {"start": 41, "end": 51, "label": "LOCATION"}]}
+{"id": "utt_10103", "text": "aurora zero seven two seven five zero zero like seven zero four", "entities": [{"start": 0, "end": 6, "label": "CITY"}, {"start": 7, "end": 63, "label": "PHONE"}]}
+{"id": "utt_10014", "text": "contact details arjun kapoor eight two eight to c dot kulkarni at email dot com guwahati", "entities": [{"start": 16, "end": 28, "label": "PERSON_NAME"}, {"start": 29, "end": 47, "label": "PHONE"}, {"start": 48, "end": 79, "label": "EMAIL"}, {"start": 80, "end": 88, "label": "CITY"}]}
+{"id": "utt_10050", "text": "you know shipping to shah patel at the building in chandigarh", "entities": [{"start": 21, "end": 31, "label": "PERSON_NAME"}, {"start": 35, "end": 47, "label": "LOCATION"}, {"start": 51, "end": 61, "label": "CITY"}]}
+{"id": "utt_10129", "text": "you know i received an error message", "entities": []}
+{"id": "utt_10100", "text": "billing address is the university indore", "entities": [{"start": 19, "end": 33, "label": "LOCATION"}, {"start": 34, "end": 40, "label": "CITY"}]}
+{"id": "utt_10048", "text": "customer mary smith card nine six eight nine three one one eight four eight one nine one nine three nine phone 224 wait one nine six ate one five seven two two five", "entities": [{"start": 9, "end": 19, "label": "PERSON_NAME"}, {"start": 25, "end": 104, "label": "CREDIT_CARD"}, {"start": 111, "end": 164, "label": "PHONE"}]}
+{"id": "utt_10090", "text": "my appointment is on 20 nov 2016 at the market", "entities": [{"start": 21, "end": 32, "label": "DATE"}, {"start": 36, "end": 46, "label": "LOCATION"}]}
+{"id": "utt_10118", "text": "hi i need to update my phone number to four two zero nine 6 1 7 1 three 7", "entities": [{"start": 39, "end": 73, "label": "PHONE"}]}
+{"id": "utt_10004", "text": "send receipt to patel dash davis at outlook dot com for purchase on september 2024", "entities": [{"start": 16, "end": 51, "label": "EMAIL"}, {"start": 68, "end": 82, "label": "DATE"}]}
+{"id": "utt_10134", "text": "i need to update my information", "entities": []}
+{"id": "utt_10088", "text": "deliver to the region in tokyo contact swati j jackson", "entities": [{"start": 11, "end": 21, "label": "LOCATION"}, {"start": 25, "end": 30, "label": "CITY"}, {"start": 39, "end": 54, "label": "PERSON_NAME"}]}
+{"id": "utt_10070", "text": "nikhil underscore pandey at outlook dot com thanks", "entities": [{"start": 0, "end": 43, "label": "EMAIL"}]}
+{"id": "utt_10028", "text": "call back number 2104565300 name sinha shweta alright", "entities": [{"start": 17, "end": 27, "label": "PHONE"}, {"start": 33, "end": 45, "label": "PERSON_NAME"}]}
+{"id": "utt_10062", "text": "alright my phone number is one ate seven zero nine nine five two three three i stay in barcelona", "entities": [{"start": 27, "end": 76, "label": "PHONE"}, {"start": 87, "end": 96, "label": "CITY"}]}
+{"id": "utt_10054", "text": "mailing address dallas downtown", "entities": [{"start": 16, "end": 22, "label": "CITY"}, {"start": 23, "end": 31, "label": "LOCATION"}]}
+{"id": "utt_10142", "text": "going downtown", "entities": []}
+{"id": "utt_10114", "text": "yeah my card is two six eight nine 5291 3597 nine seven nine four expires jan 2 twenty twenty 4", "entities": [{"start": 16, "end": 65, "label": "CREDIT_CARD"}, {"start": 74, "end": 95, "label": "DATE"}]}
+{"id": "utt_10130", "text": "i would like to make a complaint", "entities": []}
+{"id": "utt_10106", "text": "call me on 8455956974 i live in aurora", "entities": [{"start": 11, "end": 21, "label": "PHONE"}, {"start": 32, "end": 38, "label": "CITY"}]}
+{"id": "utt_10022", "text": "give me a second address in london is", "entities": [{"start": 28, "end": 34, "label": "CITY"}]}
+{"id": "utt_10141", "text": "well mark my words", "entities": []}
+{"id": "utt_10137", "text": "er send to", "entities": []}
+{"id": "utt_10097", "text": "sarah singh at area code 376 then five too five zero to six three regarding look", "entities": [{"start": 0, "end": 11, "label": "PERSON_NAME"}, {"start": 15, "end": 65, "label": "PHONE"}]}
+{"id": "utt_10008", "text": "address in austin is", "entities": [{"start": 11, "end": 17, "label": "CITY"}]}
+{"id": "utt_10135", "text": "i received an error message look", "entities": []}
+{"id": "utt_10029", "text": "moving from corona to corona soon", "entities": [{"start": 12, "end": 18, "label": "CITY"}, {"start": 22, "end": 28, "label": "CITY"}]}
+{"id": "utt_10123", "text": "this is a follow up call listen", "entities": []}
+{"id": "utt_10056", "text": "card ending five three eight one nine six three five two five one one two six nine five name david shah", "entities": [{"start": 12, "end": 87, "label": "CREDIT_CARD"}, {"start": 93, "end": 103, "label": "PERSON_NAME"}]}
+{"id": "utt_10009", "text": "uh the card number that would be seven too zero two eight five five seven one seven to three won one six six", "entities": [{"start": 33, "end": 108, "label": "CREDIT_CARD"}]}
+{"id": "utt_10013", "text": "akash brown will arrive in bangalore on 3 slash 1 slash 2023 contact at area code 888 then two five eight won eight five three basically", "entities": [{"start": 0, "end": 11, "label": "PERSON_NAME"}, {"start": 27, "end": 36, "label": "CITY"}, {"start": 40, "end": 60, "label": "DATE"}, {"start": 72, "end": 126, "label": "PHONE"}]}
+{"id": "utt_10075", "text": "sachin chopra 5 mar 2024", "entities": [{"start": 0, "end": 13, "label": "PERSON_NAME"}, {"start": 14, "end": 24, "label": "DATE"}]}
+{"id": "utt_10131", "text": "i want to cancel my subscription", "entities": []}
+{"id": "utt_10020", "text": "booking for thomas singh party of two on 16 nov 2017 see", "entities": [{"start": 12, "end": 24, "label": "PERSON_NAME"}, {"start": 41, "end": 52, "label": "DATE"}]}
+{"id": "utt_10064", "text": "kind of send invoice to gaurav dash joshi at icloud dot com attention joshi mary", "entities": [{"start": 24, "end": 59, "label": "EMAIL"}, {"start": 70, "end": 80, "label": "PERSON_NAME"}]}
+{"id": "utt_10061", "text": "card like too five won one you know hmm", "entities": [{"start": 10, "end": 26, "label": "CREDIT_CARD"}]}
+{"id": "utt_10085", "text": "meeting at the building in chennai on apr 9 twenty twenty 5", "entities": [{"start": 11, "end": 23, "label": "LOCATION"}, {"start": 27, "end": 34, "label": "CITY"}, {"start": 38, "end": 59, "label": "DATE"}]}
+{"id": "utt_10144", "text": "you know send to", "entities": []}
+{"id": "utt_10058", "text": "reservation for ramesh rodriguez on apr 5 let me correct that 16", "entities": [{"start": 16, "end": 32, "label": "PERSON_NAME"}, {"start": 36, "end": 64, "label": "DATE"}]}
+{"id": "utt_10053", "text": "well card ending 1267 9173 7638 4789 name susan rodriguez", "entities": [{"start": 17, "end": 36, "label": "CREDIT_CARD"}, {"start": 42, "end": 57, "label": "PERSON_NAME"}]}
+{"id": "utt_10034", "text": "call back number one two eight four six too six four one zero name deepak pillai", "entities": [{"start": 17, "end": 61, "label": "PHONE"}, {"start": 67, "end": 80, "label": "PERSON_NAME"}]}
+{"id": "utt_10132", "text": "um can someone assist me please", "entities": []}
+{"id": "utt_10006", "text": "meeting singh singh at the post office on saturday mar 21 call one seven six nine", "entities": [{"start": 8, "end": 19, "label": "PERSON_NAME"}, {"start": 23, "end": 38, "label": "LOCATION"}, {"start": 42, "end": 57, "label": "DATE"}, {"start": 63, "end": 81, "label": "PHONE"}]}
+{"id": "utt_10041", "text": "i will be in toronto on jun 28 actually no 13", "entities": [{"start": 13, "end": 20, "label": "CITY"}, {"start": 24, "end": 45, "label": "DATE"}]}
+{"id": "utt_10126", "text": "i forgot my username", "entities": []}
+{"id": "utt_10057", "text": "somewhere in aurora i think listen", "entities": [{"start": 13, "end": 19, "label": "CITY"}]}
+{"id": "utt_10035", "text": "you see payment from anita card 4643 2027 8356 4110 date the 23 of july", "entities": [{"start": 21, "end": 26, "label": "PERSON_NAME"}, {"start": 32, "end": 51, "label": "CREDIT_CARD"}, {"start": 57, "end": 71, "label": "DATE"}]}

@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Model outputs
+out/
+out_improved/
+out_improved_v2/
+
+# OS files
+.DS_Store
+*.pdf
+
+# IDE
+.vscode/
+.idea/
